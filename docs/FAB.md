@@ -8,7 +8,7 @@ regenerated from the routed board on 2026-08-04.
 > The files here are regenerated from the routed board, i.e. one commit later than
 > what was built.
 
-This document is about rev A (**CANary**). Rev B (**CANary Dev Edition**) has its own
+This document is about rev A (**CANary**). Rev B (**CANary Pro Edition**) has its own
 packages, generic and JLCPCB, in [`../hardware/rev-b/fab/`](../hardware/rev-b/fab/), with
 how they are made and what to check before ordering in
 [`../hardware/rev-b/REV-B.md`](../hardware/rev-b/REV-B.md#fab-package). The rack front-panel

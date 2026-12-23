@@ -10,7 +10,7 @@ hardware you can build yourself.
 
 **ESP32-S3 · W5500 Ethernet · ADM3053 isolated CAN · USB-C PD power · three
 Neutrik etherCONs**, in a one-piece 3D-printed case. A second variant of the
-same design, the **CANary Dev Edition**, adds PoE and brings the board's
+same design, the **CANary Pro Edition**, adds PoE and brings the board's
 insides out to a front-panel header ([two variants](#two-variants)).
 
 <p align="center">
@@ -30,7 +30,7 @@ insides out to a front-panel header ([two variants](#two-variants)).
 > amplifier power cycles and long runs are untested, and only one board has been
 > tried. Treat it as a development platform, not show equipment.
 >
-> **CANary Dev Edition (rev B)** is designed and routed (DRC 0 errors, 0
+> **CANary Pro Edition (rev B)** is designed and routed (DRC 0 errors, 0
 > unconnected) and its fab packages are made, but it has **never been ordered,
 > built or powered**. Nothing about rev B, PoE included, is proven on hardware.
 
@@ -41,7 +41,7 @@ isolated CAN, USB-C PD input and three etherCONs, with a few parts swapped for
 PoE (below). It is generated from rev A's routed board, keeping rev A's routing
 and checking it is still on the expected nets ([REV-B.md](hardware/rev-b/REV-B.md)).
 
-| | **CANary** (rev A) | **CANary Dev Edition** (rev B) |
+| | **CANary** (rev A) | **CANary Pro Edition** (rev B) |
 |---|---|---|
 | In short | the simple board: self-contained, made for the desktop tube case | rev A with its insides brought out, for a 1U rack box or an enclosure of your own |
 | Files | [`hardware/`](hardware/) | [`hardware/rev-b/`](hardware/rev-b/REV-B.md), and the front-panel board in [`hardware/frontpanel/`](hardware/frontpanel/README.md) |
@@ -67,8 +67,8 @@ compared with a real module.
 | Path | What |
 |---|---|
 | [`hardware/`](hardware/) | Rev A board (**CANary**): KiCad 10 project (4 sheets, 100 × 81 mm, 4 layers), symbol/footprint library, fab outputs (Gerbers, BOM, pick-and-place, interactive BOM) and the design scripts that placed and routed it |
-| [`hardware/rev-b/`](hardware/rev-b/) | Rev B board (**CANary Dev Edition**): KiCad 10 project (5 sheets), generic and JLCPCB fab packages, the scripts that generate it from rev A's board, and the write-up, [REV-B.md](hardware/rev-b/REV-B.md) |
-| [`hardware/frontpanel/`](hardware/frontpanel/) | The Dev Edition's rack front-panel board (84 × 26 mm, 2 layers): four LEDs, RESET and BOOT on a 16-way ribbon, with its fab files and a panel drilling drawing |
+| [`hardware/rev-b/`](hardware/rev-b/) | Rev B board (**CANary Pro Edition**): KiCad 10 project (5 sheets), generic and JLCPCB fab packages, the scripts that generate it from rev A's board, and the write-up, [REV-B.md](hardware/rev-b/REV-B.md) |
+| [`hardware/frontpanel/`](hardware/frontpanel/) | The Pro Edition's rack front-panel board (84 × 26 mm, 2 layers): four LEDs, RESET and BOOT on a 16-way ribbon, with its fab files and a panel drilling drawing |
 | [`hardware/fab/test/`](hardware/fab/test/) | Bench bring-up procedure, functional test spec, probe points, and the bring-up log of board #1 |
 | [`hardware/enclosure/`](hardware/enclosure/) | The one-piece **tube** case: parametric generator (CadQuery), STEP and STL for the body, end plates, LED window insert and switch cover, ready-sliced Bambu Lab plates, a jig for pressing the heat-set inserts, and a 2U [rack panel](hardware/enclosure/rack/README.md) that holds a tube in a collar (19-inch or 10-inch) |
 | [`firmware/`](firmware/) | ESP-IDF 5.5 firmware: the Ethernet bridge, discovery responder, CAN at dbCAN's fixed 100 kbit/s, status LEDs, and an optional USB network device with an on-device settings page |
@@ -163,7 +163,7 @@ your own assumption proves nothing.
 - [ ] Recovery after a CAN cable pull, on a board (fixed in development firmware, not yet
       here); amplifier power cycles, LAN pulls and long runs
 - [ ] R1 discovering a unit over USB; Windows hosts for the USB network image
-- [ ] CANary Dev Edition (rev B) on hardware: designed, routed and packaged with PoE, the
+- [ ] CANary Pro Edition (rev B) on hardware: designed, routed and packaged with PoE, the
       front-panel header, port pads and mounting holes, never ordered. First the
       [checks before ordering](hardware/rev-b/REV-B.md#what-to-check-before-ordering),
       then a build and a bring-up

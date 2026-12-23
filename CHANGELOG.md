@@ -14,9 +14,9 @@
   **Not printed yet.** It replaces the three-slot panel published earlier the same day.
 - **Two variants of one design.** The README now presents **CANary** (rev A), the simple
   board: USB-C PD powered, self-contained, made for the desktop tube case; and the
-  **CANary Dev Edition** (rev B), with a table comparing them. Rev A is the one that has
+  **CANary Pro Edition** (rev B), with a table comparing them. Rev A is the one that has
   been built.
-- **Hardware rev B, the CANary Dev Edition** (`hardware/rev-b/`, write-up `REV-B.md`): rev A
+- **Hardware rev B, the CANary Pro Edition** (`hardware/rev-b/`, write-up `REV-B.md`): rev A
   plus a keyed 16-way front-panel header (J501: buffered LED sinks, RESET, BOOT, I2C, two
   spare GPIOs), DNP pads for CAN, the termination switch, USB data and a 5 V aux input,
   802.3af PoE (SDAPO DP9900M-5V) with a TPS2116 power mux giving it priority over USB-C,

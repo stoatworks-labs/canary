@@ -120,7 +120,7 @@ place of the M3 × 12, and the face 0.5 mm forward of the tube and 0.5 mm into i
   ear slots are numbers, not trials. Sliding a printed tube 93.5 mm along the trough
   assumes neither part is bowed by more than that.
 - In a rack the lid's status LEDs face the unit above, not the front.
-- The **Dev Edition** board (rev B) has the same outline and the same jack positions, so
+- The **Pro Edition** board (rev B) has the same outline and the same jack positions, so
   it should go in the same tube and therefore the same collar, but its PoE module's feet,
   two bridge rectifiers and three small passives sit in the 2.5 mm strip under the tube's
   right-hand board rail, where the tube leaves 0.6 mm of headroom. That has not been
